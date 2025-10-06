@@ -1,0 +1,180 @@
+/* index.html */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f9f9f9;
+}
+
+
+
+h1 {
+    color: #333;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 8px;
+    margin-right: 5px;
+    margin-bottom: 4px;
+}
+
+button {
+    padding: 8px 12px;
+    background: #007acc;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005fa3;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+/* Navbar */
+.navbar {
+    background: #333;
+    padding: 0.5rem;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* estilos catalog card */
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 310px);
+    gap: 22px;
+}
+
+.catalogCard {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    row-gap: 4px;
+    width: 100%;
+    height: 100%;
+    border: 2px solid black;
+    border-radius: 4px;
+    transition: transform .3s ease;
+  
+}
+
+.catalogCard:hover {
+    transform: scale(1.05);
+}
+
+.catalogCard>img {
+    box-sizing: border-box;
+    width: 100%;
+    height: 50%;
+    padding: 6px;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.catalogCard>p {
+    text-align: start;
+    margin-left: 10px;
+    margin-top: 4px;
+    margin-bottom: 2px;
+}
+
+.buttonCardModal {
+    border-radius: 10px;
+    margin-top: 12%;
+    margin-left: 25%;
+    height: 15%;
+    width: 50%;
+}
+
+/* modal styles */
+        .modalItemContainer {
+            position: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0 0 auto;
+            width: 100%;
+            height: 100%;
+            margin-top: -20px;
+            margin-left: -20px;
+            z-index: 1000000;
+            background-color: rgba(0, 0, 0, 0.7);
+            opacity: 1;
+            transition-property: display opacity;
+            transition-duration: .5s;
+            transition-behavior: allow-discrete;
+            @starting-style{
+                opacity: 0;
+            }
+        }
+
+        .modalItemContainer > #modalItem {
+            width: 34%;
+            height: 84%;
+            background-color: white;
+            border: 2px solid black;
+            border-radius: 20px;
+            
+        }
+        /* @media (width < 900px){
+          .modalItemContainer > #modalItem {
+            width: 83%;
+          }  
+        } */
+        
+        .contentModalCard{
+            box-sizing: border-box;
+            height: 44%;
+            padding: 6px;
+
+        }
+        #descriptionModal{
+            height: 30%;
+            overflow-y: auto;
+        }
+        .modalImage {
+            box-sizing: border-box;
+            width: 100%;
+            height: 50%;
+            padding: 6px;
+            border-radius: 18px 18px 0 0;
+        }
+        .hidden{
+            display: none;
+            opacity: 0;
+            transition-property: display opacity;
+            transition-duration: .5s;
+            transition-behavior: allow-discrete;
+        }
